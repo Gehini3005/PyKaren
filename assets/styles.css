@@ -1,0 +1,125 @@
+/* ===========================================================
+   PyKaren - Global Stylesheet
+   Glassmorphism + gradients, dark/light theme via CSS variables
+   =========================================================== */
+
+html, body, [class*="css"]  {
+    font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+}
+
+section[data-testid="stSidebar"] {
+    background: var(--bg-secondary);
+    border-right: 1px solid var(--card-border);
+}
+
+.pk-sidebar-brand {
+    font-size: 1.35rem;
+    padding: 6px 0 2px 0;
+}
+
+.pk-sidebar-user {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+/* Header */
+.pk-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    border-radius: 20px;
+    background: var(--accent-gradient);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+.pk-header-left { display:flex; align-items:center; gap:14px; }
+.pk-logo { font-size: 2.4rem; }
+.pk-title { font-size: 1.6rem; font-weight: 800; color: white; line-height:1.1; }
+.pk-subtitle { font-size: 0.95rem; color: rgba(255,255,255,0.85); }
+
+/* Glass cards */
+.pk-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.pk-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 34px rgba(0,0,0,0.18);
+}
+.pk-center { text-align: center; }
+
+/* Metric cards */
+.pk-metric-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 12px;
+    transition: transform 0.15s ease;
+}
+.pk-metric-card:hover { transform: translateY(-2px); }
+.pk-metric-icon { font-size: 1.6rem; }
+.pk-metric-value {
+    font-size: 1.6rem;
+    font-weight: 800;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.pk-metric-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+
+/* Progress ring */
+.pk-ring-bg { stroke: var(--card-border); }
+.pk-ring-fg { stroke: url(#pk-gradient); stroke: var(--accent1); stroke-linecap: round; transition: stroke-dashoffset 0.5s ease; }
+.pk-ring-text { font-size: 1.1rem; font-weight: 800; fill: var(--text); }
+.pk-ring-caption { margin-top: 8px; color: var(--text-muted); font-size: 0.85rem; }
+
+/* Buttons */
+.stButton > button {
+    border-radius: 12px !important;
+    border: 1px solid var(--card-border) !important;
+    background: var(--accent-gradient) !important;
+    color: white !important;
+    font-weight: 600 !important;
+    transition: transform 0.12s ease, box-shadow 0.12s ease !important;
+    box-shadow: 0 4px 14px rgba(124,77,255,0.25);
+}
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(124,77,255,0.35);
+}
+
+/* Inputs */
+.stTextInput input, .stTextArea textarea, .stSelectbox div[data-baseweb="select"] {
+    border-radius: 12px !important;
+}
+
+/* Chat bubbles */
+[data-testid="stChatMessage"] {
+    border-radius: 16px;
+    padding: 4px 8px;
+}
+
+/* Expander (learning path cards) */
+.streamlit-expanderHeader {
+    border-radius: 12px !important;
+    background: var(--card) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: var(--accent1); border-radius: 10px; }

@@ -1,0 +1,24 @@
+# Secrets - never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data written at runtime
+exports/*
+data/*
+!exports/.gitkeep
+!data/.gitkeep
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
